@@ -11,9 +11,11 @@ class 采购管理数据类_新建采购计划单(As_dict):
 
 @dataclass
 class 采购管理数据类_提交审批表格填写(As_dict):
+    物料类别: str = ""
     选择供应商: str = ""
     单价: str = ""
     优惠金额: str = ""
+    计划交货日期: str = ""
     后缀: int = ""
 
 

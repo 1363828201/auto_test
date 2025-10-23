@@ -4,7 +4,7 @@ from dataclasses import dataclass
 
 @dataclass
 class 工艺管理数据类_订单信息(As_dict):
-    订单单号: str = "auto工艺单_时间戳"
+    订单单号: str = "auto_时间戳"
     订单类型: str = "零件"
     订单来源: str = "来源1"
     订单紧急度: str = ""
@@ -36,6 +36,14 @@ class 工艺管理数据类_新建备料明细(As_dict):
     规格型号: str = "auto规格型号"
     单位: str = "个"
     数量: str = "10"
+    后缀: int = ""
+
+@dataclass
+class 工艺管理数据类_新建备料明细_新(As_dict):
+    长: str = "100"
+    宽: str = "200"
+    高: str = "300"
+    单位: str = ""
     后缀: int = ""
 
 

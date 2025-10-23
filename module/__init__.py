@@ -14,6 +14,7 @@ from utils.globalMap import GlobalMap
 from module.登录页 import 登录页_类
 from module.首页 import 外协测试A_首页_类, 中模网_首页_类, 外协测试B_首页_类, Chloe_首页_类
 from module.工艺管理_发布订单 import 工艺管理_发布订单_类
+from module.工艺管理_发布订单_新 import 工艺管理_发布订单_新_类
 from module.外协中心_设置指派流程 import 外协中心_设置指派流程_类
 from module.外协中心_设置审批流程 import 外协中心_设置审批流程_类
 from module.采购管理_采购计划 import 采购管理_采购计划_类
@@ -66,6 +67,7 @@ class PageIns:
         self.中模网_首页 = 中模网_首页_类(self.page)
         self.Chloe_首页 = Chloe_首页_类(self.page)
         self.工艺管理_发布订单 = 工艺管理_发布订单_类(self.page)
+        self.工艺管理_发布订单_新 = 工艺管理_发布订单_新_类(self.page)
         self.外协中心_设置指派流程 = 外协中心_设置指派流程_类(self.page)
         self.外协中心_设置审批流程 = 外协中心_设置审批流程_类(self.page)
         self.采购管理_采购计划 = 采购管理_采购计划_类(self.page)

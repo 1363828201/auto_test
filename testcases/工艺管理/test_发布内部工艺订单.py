@@ -20,12 +20,12 @@ def test_发布内部工艺订单(new_context):
         工艺订单单号 = my_page_中模网.工艺管理_发布订单.发布订单(明细数量=1, 工艺流程=工艺流程信息)
         my_page_Chloe = PageIns.使用new_context登录并返回实例化的page(new_context, "Chloe")[0]
         for i in range(len(工艺流程信息)):
-            my_page_Chloe.工艺管理_新增接收.接收2(工艺订单单号)
+            my_page_Chloe.工艺管理_新增接收.搜索接收(工艺订单单号)
             my_page_Chloe.page.wait_for_timeout(2_000)
-            my_page_Chloe.工艺管理_新增上机.上机(工艺订单单号)
-            my_page_Chloe.工艺管理_新增移交.移交(工艺订单单号)
+            my_page_Chloe.工艺管理_新增上机.搜索上机(工艺订单单号)
+            my_page_Chloe.工艺管理_新增移交.搜索移交(工艺订单单号)
         my_page_Chloe.page.close()
-        my_page_中模网.工艺管理_新增验收.验收(工艺订单单号)
+        my_page_中模网.工艺管理_新增验收.搜索验收(工艺订单单号)
         my_page_中模网.工艺管理_订单列表.已完成明细详情(工艺订单单号)
         my_page_中模网.page.close()
 
